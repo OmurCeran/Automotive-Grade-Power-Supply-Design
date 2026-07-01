@@ -1,0 +1,17 @@
+Reference	Qty	Value	Part Number	Datasheet
+3V3	1	VOUT(3.3V)	TestPoint_THTPad_2.0x2.0mm_Drill1.0mm	
+C1	1	2.2uF	GCM31CR71H225KA55L	https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM31CR71H225KA55-01A-EN_PDF_CERAMICCAPACITORSMD
+C2,C3,C5	3	100nF	GCM188R71H104KA57D	https://www.digikey.com/en/products/detail/murata-electronics/GCM188R71H104KA57D/1641653
+C4	1	22uF	GCM32ER71A226KE12L	https://www.digikey.com/en/products/detail/murata-electronics/GCM32ER71A226KE12L/1641671?s=N4IgTCBcDaIOIGECyBmMBRASgdgIwEEwwA2AaXVzABkQBdAXyA
+C6	1	100nF	CGA4J2X7R1H104K125AA	https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf
+CR1	1	B340A-13-F	B340A-13-F	https://www.diodes.com/assets/Datasheets/ds30891.pdf
+D1	1	SMAJ24CA	SMAJ24CA	https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet
+FB1	1	FerriteBead_Small	BLM18KG601SH1D	https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9101_PDF_FERRITEBEADINDUCTORTYPEFILTER?lastModifiedDatetime=20250918112957
+GND1,GND2	2	GND	TestPoint_THTPad_D2.0mm_Drill1.0mm	
+L1	1	4532_784773068	784773068	https://www.we-online.com/catalog/datasheet/784773068.pdf?ki
+R1	1	604k	CRCW0603604KFKEA	https://www.vishay.com/docs/20035/dcrcwe3.pdf
+R2	1	100K	CRCW0603100KFKEA	https://www.vishay.com/docs/20035/dcrcwe3.pdf
+R3	1	51K	CRCW060351K1FKEA	https://www.vishay.com/docs/20035/dcrcwe3.pdf
+R4	1	22.1K	CRCW060322K1FKEA	https://www.vishay.com/docs/20035/dcrcwe3.pdf
+U1	1	TPS560430XFDBVR	TPS560430	https://www.ti.com/lit/ds/symlink/tps560430.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1782727325259&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Ftps560430
+VIN1	1	VIN(7.5Vto36V)	TestPoint_THTPad_2.0x2.0mm_Drill1.0mm	
